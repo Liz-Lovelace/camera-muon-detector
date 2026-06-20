@@ -1,0 +1,22 @@
+# Raw capture data — large, not committed. Regenerate with capture.py/longrun.py.
+captures/
+*.jpg
+*.jpeg
+
+# Per-batch generated artifacts (regenerable)
+hits.json
+*.html
+run.log
+longrun.log
+regen.out
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# NOTE: collage.png and composite.png at the repo root ARE committed
+# (the showcase images); only data-dir PNGs would be ignored if placed under captures/.
